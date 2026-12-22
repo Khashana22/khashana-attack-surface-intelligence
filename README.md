@@ -4,7 +4,7 @@
 
 [![Deployment: Vercel](https://img.shields.io/badge/Deployment-Vercel%20Live-0070F3?style=flat-square&logo=vercel&logoColor=white)](https://khashana-attack-surface-intelligenc.vercel.app/)
 [![Node.js Runtime](https://img.shields.io/badge/Node.js-22%20LTS-339933?style=flat-square&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
-[![Test Suite](https://img.shields.io/badge/Tests-7%2F7%20Passing-brightgreen?style=flat-square&logo=node.js&logoColor=white)](#testing--quality-assurance)
+[![CI](https://github.com/Khashana22/khashana-attack-surface-intelligence/actions/workflows/ci.yml/badge.svg)](https://github.com/Khashana22/khashana-attack-surface-intelligence/actions/workflows/ci.yml)
 [![Zero External Dependencies](https://img.shields.io/badge/Dependencies-Zero%20Runtime%20npm-blue?style=flat-square)](#technology-stack)
 [![Security Policy](https://img.shields.io/badge/Target%20Policy-Controlled%20Simulation-success?style=flat-square)](#security-boundaries--disclaimer)
 
